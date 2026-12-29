@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write Developer Docs"
+  short_description: "Build and verify developer guides and documentation sites"
+  default_prompt: "Use $write-developer-docs to plan, write, and verify this project's documentation."
