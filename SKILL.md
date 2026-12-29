@@ -1,6 +1,6 @@
 ---
 name: write-developer-docs
-description: Plan, write, build, audit and maintain developer documentation and self-service help sites for any project, including OSSIES and docs.ossies.in. Use for feature explanations, documentation architecture, onboarding, quickstarts, tutorials, API or SDK references, CLI guides, troubleshooting, migrations, Markdown or MDX pages, search and navigation, and verification of documentation against product evidence.
+description: Plan, write, build, audit and maintain developer documentation and self-service help sites for any project. Use for feature explanations, documentation architecture, onboarding, quickstarts, tutorials, API or SDK references, CLI guides, troubleshooting, migrations, Markdown or MDX pages, search and navigation, and verification of documentation against product evidence.
 ---
 
 # Write Developer Docs
@@ -11,7 +11,7 @@ Help a specific reader accomplish a task, understand a decision or look up a pre
 
 - For a page or feature, use [page recipes](references/page-recipes.md). Write the finished page. When a complex feature needs a family of pages, separate learning, doing, understanding and lookup. Keep a simple feature on one page when that serves the reader.
 - For an entire portal, section, implementation or audit, also use [site planning and acceptance](references/site.md). Deliver the requested scope. If asked for planning alone, produce a prioritized route map, dependencies and page briefs.
-- For OSSIES, also use the [project profile and worked MDX draft](references/ossies.md). For other projects ignore that profile. Do not impose its stack, brand, roles or domain.
+- For a public product or help center, use the [product documentation example](references/product-help.md). Adapt audience, terminology, stack and access to the target project.
 - For style selection, benchmarking or a difficult editorial decision, consult [14 documentation examples](references/research.md). Choose patterns for the problem at hand. Treat the examples as writing models only. Browse current primary sources when required to verify a product, version, or comparison.
 - For a rendered static site, use [the optional local checker](scripts/check_site.py) as described in the site guide. Use the project's own tools first.
 

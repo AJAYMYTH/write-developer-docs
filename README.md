@@ -12,7 +12,7 @@ A reusable AI agent skill for planning, writing, building, and maintaining accur
 - Documentation architecture, search, navigation, redirects, accessibility, and maintenance.
 - Evidence-based documentation that reflects the implemented product and its actual availability.
 
-The skill works with existing projects and different documentation frameworks. It includes an optional [OSSIES profile](references/ossies.md) and original editorial patterns drawn from 14 developer documentation sites.
+The skill works with existing projects and different documentation frameworks. It includes a [product documentation and help center example](references/product-help.md) and original editorial patterns drawn from 14 developer documentation sites.
 
 ## Install
 
@@ -56,7 +56,7 @@ For a larger project, request a documentation inventory and route map first. Ask
 | [references/page-recipes.md](references/page-recipes.md) | Content templates and writing techniques |
 | [references/site.md](references/site.md) | Portal architecture and acceptance |
 | [references/research.md](references/research.md) | Research notes with primary-source links |
-| [references/ossies.md](references/ossies.md) | Optional OSSIES profile and fictionalized example |
+| [references/product-help.md](references/product-help.md) | Reusable product help center example |
 | [scripts/check_site.py](scripts/check_site.py) | Read-only local static HTML checker |
 | [docs/USER-GUIDE.md](docs/USER-GUIDE.md) | Setup and usage instructions |
 | [docs/EXAMPLES.md](docs/EXAMPLES.md) | Copyable example prompts and brief evaluations |

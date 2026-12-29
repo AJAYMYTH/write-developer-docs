@@ -32,10 +32,11 @@ retry behavior. Link to the exhaustive API reference. Test only in the
 authorized environment and label untested examples.
 ```
 
-## Update OSSIES documentation
+## Update product documentation
 
 ```text
-Use write-developer-docs and its OSSIES profile. Inspect the current
+Use write-developer-docs and the generic product documentation example.
+Inspect the current
 docs site source, support pages and actual release. Preserve templates,
 component conventions and canonical routes. For each implemented feature,
 create an appropriate MDX page, verify prerequisites and user-visible

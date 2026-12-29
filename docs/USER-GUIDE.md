@@ -48,7 +48,7 @@ For agent-specific behavior, consult [Codex skills](https://learn.chatgpt.com/do
 
 ## 3. Confirm the skill is loaded
 
-Use your agent's skill selector or explicitly invoke the skill. Ask it to describe the available page types and the checks it will run for your project. It should distinguish source evidence from assumptions and use the optional OSSIES profile only for OSSIES.
+Use your agent's skill selector or explicitly invoke the skill. Ask it to describe the available page types and the checks it will run for your project. It should distinguish source evidence from assumptions and apply the relevant example to your project.
 
 If a skill does not appear, confirm the directory name, required `SKILL.md`, active workspace and the agent's discovery rules. Reopen the session if the client's docs require it. A user of a chat-only agent can provide the required files directly.
 
@@ -72,9 +72,9 @@ Ask the agent to inventory the current routes, identify reader questions, priori
 
 Ask for the purpose, eligibility, actor, entry point, state before and after, exact choices, concrete example, limitations and recovery. Use separate pages for exhaustive API details where needed.
 
-### Document OSSIES
+### Document a product or help center
 
-Give the agent authorized access to the current OSSIES code and docs sources. Ask it to use the OSSIES profile as a starting point, verify feature availability, preserve the existing design system, and use the correct public application destinations. Treat the profile's sample as illustrative.
+Give the agent authorized access to the product code and docs sources. Ask it to use the generic product documentation example, verify feature availability, preserve the existing design system, and use confirmed application destinations. Treat the example as illustrative.
 
 See [example prompts](EXAMPLES.md) for more tasks.
 
